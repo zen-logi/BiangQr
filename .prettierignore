@@ -1,0 +1,6 @@
+.idea/
+.wrangler/
+dist/
+pnpm-lock.yaml
+public/
+src/qr/strokes.json

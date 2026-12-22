@@ -1,0 +1,31 @@
+# Dependencies and build output
+node_modules/
+.pnpm-store/
+.vite/
+dist/
+*.tsbuildinfo
+
+# Wrangler state and local environment variables
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+
+# Local design review and the superseded sample
+/design-qa.md
+/docs/biang.png
+
+# Test output and logs
+/coverage/
+/playwright-report/
+/test-results/
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+Desktop.ini

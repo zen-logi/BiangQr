@@ -1,0 +1,31 @@
+{
+  "name": "biang",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.18.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "fix": "prettier --write .",
+    "test": "tsx --test src/qr/*.test.ts tests/*.test.ts",
+    "preview": "vite preview",
+    "workers:dev": "pnpm build && wrangler dev",
+    "deploy": "pnpm build && wrangler deploy"
+  },
+  "dependencies": {
+    "@ribpay/qr-code-generator": "1.0.6"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "@phosphor-icons/core": "2.1.1",
+    "@resvg/resvg-js": "2.6.2",
+    "@types/node": "^22.19.0",
+    "jsqr": "1.4.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "~5.9.3",
+    "vite": "8.4.5",
+    "wrangler": "4.176.2",
+    "zxing-wasm": "3.1.9"
+  }
+}

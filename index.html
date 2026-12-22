@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biang</title>
+    <meta
+      name="description"
+      content="URLから、点の集まりが「𰻞」に見えるQRコードをブラウザで生成。PNGとSVGで保存できます。"
+    />
+    <link rel="icon" href="/glyph/seal.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <header>
+      <h1 lang="en"><img src="/glyph/seal.svg" alt="" width="30" height="30" />Biang</h1>
+    </header>
+
+    <main>
+      <div id="artboard">
+        <img id="preview" alt="白黒の点で「𰻞」を描いたQRコード" hidden />
+        <p id="error" role="alert"></p>
+        <noscript>生成するにはJavaScriptを有効にしてください。</noscript>
+      </div>
+      <div class="entry">
+        <textarea
+          id="text"
+          rows="1"
+          placeholder="https://example.com/"
+          aria-label="URL"
+          aria-describedby="error"
+          inputmode="url"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+        ></textarea>
+        <button
+          id="paste"
+          class="icon clipboard"
+          type="button"
+          aria-label="貼り付け"
+          title="貼り付け"
+        ></button>
+        <button
+          id="clear"
+          class="icon close"
+          type="button"
+          aria-label="入力を消す"
+          title="入力を消す"
+          hidden
+        ></button>
+      </div>
+      <div class="downloads">
+        <button type="button" data-format="png" aria-label="PNGで保存" disabled>PNG</button>
+        <button type="button" data-format="svg" aria-label="SVGで保存" disabled>SVG</button>
+      </div>
+      <p id="notice" role="status"></p>
+    </main>
+
+    <footer>QRコードは株式会社デンソーウェーブの登録商標です。</footer>
+  </body>
+</html>
